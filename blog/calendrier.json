@@ -119,315 +119,536 @@
    "titre": "Jardinier à Agde et au Cap d’Agde : jardins de villas et résidences secondaires",
    "categorie": "Communes",
    "mots_cles": "jardinier Agde, jardinier Cap d'Agde",
-   "image": "piscine.jpg"
+   "image": "piscine.jpg",
+   "date": "2027-02-01"
   },
   {
    "slug": "palmier-charancon-beziers",
    "titre": "Charançon rouge du palmier autour de Béziers : reconnaître les signes et réagir",
    "categorie": "Entretien",
    "mots_cles": "charançon rouge palmier Béziers",
-   "image": "palmier.jpg"
+   "image": "palmier.jpg",
+   "date": "2027-02-04"
   },
   {
    "slug": "jardinier-pezenas",
    "titre": "Jardinier à Pézenas : entretenir un jardin de maison de village ou de mas",
    "categorie": "Communes",
    "mots_cles": "jardinier Pézenas, paysagiste Pézenas",
-   "image": "massif-euphorbe.jpg"
+   "image": "massif-euphorbe.jpg",
+   "date": "2027-02-08"
   },
   {
    "slug": "jardin-sec-mediterraneen-beziers",
    "titre": "Créer un jardin sec à Béziers : beau toute l’année avec très peu d’eau",
    "categorie": "Aménagement",
    "mots_cles": "jardin sec Béziers, plantes sans arrosage Hérault",
-   "image": "jardin-sec-banquette.jpg"
+   "image": "jardin-sec-banquette.jpg",
+   "date": "2027-02-11"
   },
   {
    "slug": "jardinier-vias-portiragnes",
    "titre": "Jardinier à Vias et Portiragnes : entretien de jardins près de la mer",
    "categorie": "Communes",
    "mots_cles": "jardinier Vias, jardinier Portiragnes",
-   "image": "terrasse.jpg"
-  },
-  {
-   "slug": "taille-fruitiers-hiver-herault",
-   "titre": "Tailler ses arbres fruitiers en hiver dans l’Hérault : le guide simple",
-   "categorie": "Taille et élagage",
-   "mots_cles": "taille fruitiers hiver Hérault",
-   "image": "arbre-cepee.jpg"
-  },
-  {
-   "slug": "jardinier-narbonne",
-   "titre": "Jardinier à Narbonne : je viens aussi chez vous",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Narbonne, paysagiste Narbonne",
-   "image": "jardin-zen.jpg"
+   "image": "terrasse.jpg",
+   "date": "2027-02-15"
   },
   {
    "slug": "debroussaillement-obligatoire-herault",
    "titre": "Débroussaillement obligatoire dans l’Hérault : qui est concerné et quand le faire",
    "categorie": "Réglementation",
    "mots_cles": "débroussaillement obligatoire Hérault, OLD",
-   "image": "panneau-chantier.jpg"
+   "image": "panneau-chantier.jpg",
+   "date": "2027-02-18"
   },
   {
-   "slug": "jardinier-maraussan-cazouls",
-   "titre": "Jardinier à Maraussan et Cazouls-lès-Béziers : haies, oliviers et entretien",
+   "slug": "jardinier-narbonne",
+   "titre": "Jardinier à Narbonne : je viens aussi chez vous",
    "categorie": "Communes",
-   "mots_cles": "jardinier Maraussan, jardinier Cazouls-lès-Béziers",
-   "image": "olivier.jpg"
-  },
-  {
-   "slug": "preparer-jardin-printemps-beziers",
-   "titre": "Préparer son jardin pour le printemps à Béziers : la liste de mars",
-   "categorie": "Entretien",
-   "mots_cles": "jardin printemps Béziers, travaux mars",
-   "image": "massif-piscine.jpg"
-  },
-  {
-   "slug": "jardinier-capestang",
-   "titre": "Jardinier à Capestang : entretenir son jardin au bord du canal du Midi",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Capestang",
-   "image": "haie-large.jpg"
-  },
-  {
-   "slug": "arrosage-goutte-a-goutte-beziers",
-   "titre": "Goutte-à-goutte : arroser moins et mieux dans un jardin de l’Hérault",
-   "categorie": "Aménagement",
-   "mots_cles": "goutte à goutte Béziers, arrosage jardin Hérault",
-   "image": "massif-traverses.jpg"
-  },
-  {
-   "slug": "jardinier-meze-marseillan",
-   "titre": "Jardinier à Mèze et Marseillan : des jardins au bord de l’étang de Thau",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Mèze, jardinier Marseillan",
-   "image": "jardin-sec-allee.jpg"
+   "mots_cles": "jardinier Narbonne, paysagiste Narbonne",
+   "image": "jardin-zen.jpg",
+   "date": "2027-02-22"
   },
   {
    "slug": "residence-secondaire-preparer-saison",
    "titre": "Résidence secondaire près de Béziers : un jardin prêt pour l’arrivée des vacanciers",
    "categorie": "Résidences secondaires",
    "mots_cles": "jardin location saisonnière Béziers, résidence secondaire",
-   "image": "laurent-souffleur.jpg"
+   "image": "laurent-souffleur.jpg",
+   "date": "2027-02-25"
   },
   {
-   "slug": "jardinier-magalas-puissalicon",
-   "titre": "Jardinier à Magalas et Puissalicon : jardins de villages et grands terrains",
+   "slug": "preparer-jardin-printemps-beziers",
+   "titre": "Préparer son jardin pour le printemps à Béziers : la liste de mars",
+   "categorie": "Entretien",
+   "mots_cles": "jardin printemps Béziers, travaux mars",
+   "image": "massif-piscine.jpg",
+   "date": "2027-03-01"
+  },
+  {
+   "slug": "jardinier-maraussan-cazouls",
+   "titre": "Jardinier à Maraussan et Cazouls-lès-Béziers : haies, oliviers et entretien",
    "categorie": "Communes",
-   "mots_cles": "jardinier Magalas, jardinier Puissalicon",
-   "image": "arbre-cepee.jpg"
+   "mots_cles": "jardinier Maraussan, jardinier Cazouls-lès-Béziers",
+   "image": "olivier.jpg",
+   "date": "2027-03-04"
+  },
+  {
+   "slug": "arrosage-goutte-a-goutte-beziers",
+   "titre": "Goutte-à-goutte : arroser moins et mieux dans un jardin de l’Hérault",
+   "categorie": "Aménagement",
+   "mots_cles": "goutte à goutte Béziers, arrosage jardin Hérault",
+   "image": "massif-traverses.jpg",
+   "date": "2027-03-08"
+  },
+  {
+   "slug": "jardinier-capestang",
+   "titre": "Jardinier à Capestang : entretenir son jardin au bord du canal du Midi",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Capestang",
+   "image": "haie-large.jpg",
+   "date": "2027-03-11"
+  },
+  {
+   "slug": "potager-beziers-printemps",
+   "titre": "Potager à Béziers : quoi planter et quand, au fil des saisons",
+   "categorie": "Entretien",
+   "mots_cles": "potager Béziers, calendrier potager Hérault",
+   "image": "terrasse.jpg",
+   "date": "2027-03-15"
+  },
+  {
+   "slug": "jardinier-meze-marseillan",
+   "titre": "Jardinier à Mèze et Marseillan : des jardins au bord de l’étang de Thau",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Mèze, jardinier Marseillan",
+   "image": "jardin-sec-allee.jpg",
+   "date": "2027-03-18"
   },
   {
    "slug": "gazon-ou-alternative-herault",
    "titre": "Gazon dans l’Hérault : faut-il le garder ? Les alternatives qui tiennent l’été",
    "categorie": "Aménagement",
    "mots_cles": "gazon Béziers, alternative gazon sécheresse",
-   "image": "jardin-zen.jpg"
+   "image": "jardin-zen.jpg",
+   "date": "2027-03-22"
+  },
+  {
+   "slug": "jardinier-magalas-puissalicon",
+   "titre": "Jardinier à Magalas et Puissalicon : jardins de villages et grands terrains",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Magalas, jardinier Puissalicon",
+   "image": "arbre-cepee.jpg",
+   "date": "2027-03-25"
   },
   {
    "slug": "jardinier-colombiers-nissan",
    "titre": "Jardinier à Colombiers et Nissan-lez-Ensérune : entretien et taille",
    "categorie": "Communes",
    "mots_cles": "jardinier Colombiers, jardinier Nissan-lez-Ensérune",
-   "image": "haie-rue.jpg"
-  },
-  {
-   "slug": "restrictions-eau-jardin-herault",
-   "titre": "Restrictions d’eau dans l’Hérault : garder un jardin correct sans tricher",
-   "categorie": "Réglementation",
-   "mots_cles": "restrictions eau Hérault, arrosage interdit",
-   "image": "cactus.jpg"
-  },
-  {
-   "slug": "jardinier-vendres-lespignan",
-   "titre": "Jardinier à Vendres et Lespignan : jardins entre étang et vignes",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Vendres, jardinier Lespignan",
-   "image": "terrasse-bois.jpg"
-  },
-  {
-   "slug": "plantes-resistantes-secheresse-beziers",
-   "titre": "10 plantes qui résistent à la sécheresse dans un jardin de Béziers",
-   "categorie": "Aménagement",
-   "mots_cles": "plantes sécheresse Béziers, plantes méditerranéennes",
-   "image": "sauge.jpg"
-  },
-  {
-   "slug": "debroussaillage-terrain-beziers",
-   "titre": "Débroussailler un terrain à Béziers : prix, période et déroulement",
-   "categorie": "Entretien",
-   "mots_cles": "débroussaillage Béziers, nettoyage terrain",
-   "image": "panneau-chantier.jpg"
-  },
-  {
-   "slug": "jardinier-thezan-corneilhan",
-   "titre": "Jardinier à Thézan-lès-Béziers et Corneilhan : entretien régulier et chantiers",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Thézan-lès-Béziers, jardinier Corneilhan",
-   "image": "haie-laurier.jpg"
-  },
-  {
-   "slug": "entretien-jardin-copropriete-beziers",
-   "titre": "Entretien des espaces verts en copropriété à Béziers : ce qu’un syndic doit prévoir",
-   "categorie": "Professionnels",
-   "mots_cles": "entretien espaces verts copropriété Béziers",
-   "image": "massif-piscine.jpg"
-  },
-  {
-   "slug": "jardinier-bassan-espondeilhan",
-   "titre": "Jardinier à Bassan et Espondeilhan : tonte, haies et taille",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Bassan, jardinier Espondeilhan",
-   "image": "haie-large.jpg"
-  },
-  {
-   "slug": "massif-sans-entretien-beziers",
-   "titre": "Un massif presque sans entretien à Béziers : les bons choix",
-   "categorie": "Aménagement",
-   "mots_cles": "massif sans entretien, jardin facile Béziers",
-   "image": "massif-euphorbe.jpg"
-  },
-  {
-   "slug": "jardinier-coursan-fleury",
-   "titre": "Jardinier à Coursan et Fleury d’Aude : entretien de jardin et taille",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Coursan, jardinier Fleury d'Aude",
-   "image": "palmier.jpg"
-  },
-  {
-   "slug": "bougainvillier-taille-beziers",
-   "titre": "Bougainvillier, laurier-rose, lantana : tailler les fleurs du Sud au bon moment",
-   "categorie": "Taille et élagage",
-   "mots_cles": "taille bougainvillier, taille laurier-rose Béziers",
-   "image": "bougainvillier.jpg"
-  },
-  {
-   "slug": "jardinier-lignan-maureilhan",
-   "titre": "Jardinier à Lignan-sur-Orb et Maureilhan : votre jardin entre de bonnes mains",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Lignan-sur-Orb, jardinier Maureilhan",
-   "image": "jardin-sec-allee.jpg"
-  },
-  {
-   "slug": "jardin-piscine-beziers",
-   "titre": "Aménager les abords d’une piscine à Béziers : plantes et erreurs à éviter",
-   "categorie": "Aménagement",
-   "mots_cles": "abords piscine plantes, jardin piscine Béziers",
-   "image": "piscine.jpg"
-  },
-  {
-   "slug": "jardinier-bessan-florensac",
-   "titre": "Jardinier à Bessan, Florensac et Saint-Thibéry : entretien et aménagement",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Bessan, jardinier Florensac",
-   "image": "terrasse.jpg"
-  },
-  {
-   "slug": "dechets-verts-beziers",
-   "titre": "Déchets verts à Béziers : brûlage interdit, déchetteries et solutions",
-   "categorie": "Réglementation",
-   "mots_cles": "déchets verts Béziers, brûlage interdit Hérault",
-   "image": "laurent-souffleur.jpg"
-  },
-  {
-   "slug": "jardinier-montady-poilhes",
-   "titre": "Jardinier à Montady, Poilhes et Nissan : entretenir son jardin à l’année",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Montady, jardinier Poilhes",
-   "image": "olivier.jpg"
-  },
-  {
-   "slug": "contrat-entretien-jardin-beziers",
-   "titre": "Contrat d’entretien de jardin à Béziers : comment ça marche et combien ça coûte",
-   "categorie": "Prix",
-   "mots_cles": "contrat entretien jardin Béziers",
-   "image": "laurent-haie.jpg"
-  },
-  {
-   "slug": "jardinier-valros-alignan",
-   "titre": "Jardinier à Valros, Alignan-du-Vent et Abeilhan : entretien de jardin",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Valros, jardinier Alignan-du-Vent",
-   "image": "massif-traverses.jpg"
+   "image": "haie-rue.jpg",
+   "date": "2027-03-29"
   },
   {
    "slug": "terrasse-allees-nettoyage-beziers",
    "titre": "Nettoyer terrasse, allées et gazon synthétique : le grand ménage de printemps",
    "categorie": "Entretien",
    "mots_cles": "nettoyage terrasse Béziers, gazon synthétique entretien",
-   "image": "terrasse-bois.jpg"
+   "image": "terrasse-bois.jpg",
+   "date": "2027-04-01"
   },
   {
-   "slug": "jardinier-montblanc",
-   "titre": "Jardinier à Montblanc : jardins de lotissement et grands terrains",
+   "slug": "jardinier-vendres-lespignan",
+   "titre": "Jardinier à Vendres et Lespignan : jardins entre étang et vignes",
    "categorie": "Communes",
-   "mots_cles": "jardinier Montblanc Hérault",
-   "image": "haie-rue.jpg"
+   "mots_cles": "jardinier Vendres, jardinier Lespignan",
+   "image": "terrasse-bois.jpg",
+   "date": "2027-04-05"
+  },
+  {
+   "slug": "plantes-resistantes-secheresse-beziers",
+   "titre": "10 plantes qui résistent à la sécheresse dans un jardin de Béziers",
+   "categorie": "Aménagement",
+   "mots_cles": "plantes sécheresse Béziers, plantes méditerranéennes",
+   "image": "sauge.jpg",
+   "date": "2027-04-08"
+  },
+  {
+   "slug": "jardinier-thezan-corneilhan",
+   "titre": "Jardinier à Thézan-lès-Béziers et Corneilhan : entretien régulier et chantiers",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Thézan-lès-Béziers, jardinier Corneilhan",
+   "image": "haie-laurier.jpg",
+   "date": "2027-04-12"
+  },
+  {
+   "slug": "tonte-pelouse-beziers",
+   "titre": "Tondre sa pelouse à Béziers : à quelle hauteur et à quelle fréquence",
+   "categorie": "Entretien",
+   "mots_cles": "tonte pelouse Béziers, hauteur de tonte été",
+   "image": "jardin-zen.jpg",
+   "date": "2027-04-15"
+  },
+  {
+   "slug": "jardinier-bassan-espondeilhan",
+   "titre": "Jardinier à Bassan et Espondeilhan : tonte, haies et taille",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Bassan, jardinier Espondeilhan",
+   "image": "haie-large.jpg",
+   "date": "2027-04-19"
+  },
+  {
+   "slug": "massif-sans-entretien-beziers",
+   "titre": "Un massif presque sans entretien à Béziers : les bons choix",
+   "categorie": "Aménagement",
+   "mots_cles": "massif sans entretien, jardin facile Béziers",
+   "image": "massif-euphorbe.jpg",
+   "date": "2027-04-22"
+  },
+  {
+   "slug": "jardinier-coursan-fleury",
+   "titre": "Jardinier à Coursan et Fleury d’Aude : entretien de jardin et taille",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Coursan, jardinier Fleury d'Aude",
+   "image": "palmier.jpg",
+   "date": "2027-04-26"
+  },
+  {
+   "slug": "debroussaillage-terrain-beziers",
+   "titre": "Débroussailler un terrain à Béziers : prix, période et déroulement",
+   "categorie": "Entretien",
+   "mots_cles": "débroussaillage Béziers, nettoyage terrain",
+   "image": "panneau-chantier.jpg",
+   "date": "2027-04-29"
+  },
+  {
+   "slug": "jardinier-lignan-maureilhan",
+   "titre": "Jardinier à Lignan-sur-Orb et Maureilhan : votre jardin entre de bonnes mains",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Lignan-sur-Orb, jardinier Maureilhan",
+   "image": "jardin-sec-allee.jpg",
+   "date": "2027-05-03"
   },
   {
    "slug": "moustiques-jardin-beziers",
    "titre": "Moustique tigre : limiter les moustiques dans son jardin à Béziers",
    "categorie": "Entretien",
    "mots_cles": "moustique tigre jardin Béziers",
-   "image": "massif-piscine.jpg"
+   "image": "massif-piscine.jpg",
+   "date": "2027-05-06"
   },
   {
-   "slug": "jardin-ete-canicule-herault",
-   "titre": "Canicule : comment aider son jardin à passer l’été dans l’Hérault",
-   "categorie": "Entretien",
-   "mots_cles": "jardin canicule Hérault, arrosage été",
-   "image": "cactus.jpg"
+   "slug": "jardinier-bessan-florensac",
+   "titre": "Jardinier à Bessan, Florensac et Saint-Thibéry : entretien et aménagement",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Bessan, jardinier Florensac",
+   "image": "terrasse.jpg",
+   "date": "2027-05-10"
+  },
+  {
+   "slug": "jardin-piscine-beziers",
+   "titre": "Aménager les abords d’une piscine à Béziers : plantes et erreurs à éviter",
+   "categorie": "Aménagement",
+   "mots_cles": "abords piscine plantes, jardin piscine Béziers",
+   "image": "piscine.jpg",
+   "date": "2027-05-13"
+  },
+  {
+   "slug": "jardinier-montady-poilhes",
+   "titre": "Jardinier à Montady, Poilhes et Nissan : entretenir son jardin à l’année",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Montady, jardinier Poilhes",
+   "image": "olivier.jpg",
+   "date": "2027-05-17"
+  },
+  {
+   "slug": "restrictions-eau-jardin-herault",
+   "titre": "Restrictions d’eau dans l’Hérault : garder un jardin correct sans tricher",
+   "categorie": "Réglementation",
+   "mots_cles": "restrictions eau Hérault, arrosage interdit",
+   "image": "cactus.jpg",
+   "date": "2027-05-20"
+  },
+  {
+   "slug": "jardinier-valros-alignan",
+   "titre": "Jardinier à Valros, Alignan-du-Vent et Abeilhan : entretien de jardin",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Valros, jardinier Alignan-du-Vent",
+   "image": "massif-traverses.jpg",
+   "date": "2027-05-24"
+  },
+  {
+   "slug": "entretien-jardin-copropriete-beziers",
+   "titre": "Entretien des espaces verts en copropriété à Béziers : ce qu’un syndic doit prévoir",
+   "categorie": "Professionnels",
+   "mots_cles": "entretien espaces verts copropriété Béziers",
+   "image": "massif-piscine.jpg",
+   "date": "2027-05-27"
+  },
+  {
+   "slug": "jardinier-montblanc",
+   "titre": "Jardinier à Montblanc : jardins de lotissement et grands terrains",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Montblanc Hérault",
+   "image": "haie-rue.jpg",
+   "date": "2027-05-31"
   },
   {
    "slug": "location-saisonniere-jardin-avis",
    "titre": "Location saisonnière : un jardin soigné, ce sont de meilleurs avis",
    "categorie": "Résidences secondaires",
    "mots_cles": "location saisonnière jardin, gîte Béziers",
-   "image": "piscine.jpg"
+   "image": "piscine.jpg",
+   "date": "2027-06-03"
   },
   {
    "slug": "jardinier-puisserguier",
    "titre": "Jardinier à Puisserguier : entretien et taille de vos haies",
    "categorie": "Communes",
    "mots_cles": "jardinier Puisserguier",
-   "image": "haie-laurier.jpg"
+   "image": "haie-laurier.jpg",
+   "date": "2027-06-07"
   },
   {
-   "slug": "jardinier-murviel-les-beziers",
-   "titre": "Jardinier à Murviel-lès-Béziers : jardins de campagne et oliviers",
-   "categorie": "Communes",
-   "mots_cles": "jardinier Murviel-lès-Béziers",
-   "image": "olivier.jpg"
+   "slug": "jardin-ete-canicule-herault",
+   "titre": "Canicule : comment aider son jardin à passer l’été dans l’Hérault",
+   "categorie": "Entretien",
+   "mots_cles": "jardin canicule Hérault, arrosage été",
+   "image": "cactus.jpg",
+   "date": "2027-06-10"
   },
   {
    "slug": "taille-olivier-ete",
    "titre": "Taille d’été de l’olivier : enlever les gourmands au bon moment",
    "categorie": "Taille et élagage",
    "mots_cles": "gourmands olivier, taille été",
-   "image": "olivier2-apres.jpg"
+   "image": "olivier2-apres.jpg",
+   "date": "2027-06-14"
+  },
+  {
+   "slug": "jardinier-murviel-les-beziers",
+   "titre": "Jardinier à Murviel-lès-Béziers : jardins de campagne et oliviers",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Murviel-lès-Béziers",
+   "image": "olivier.jpg",
+   "date": "2027-06-21"
+  },
+  {
+   "slug": "bougainvillier-taille-beziers",
+   "titre": "Bougainvillier, laurier-rose, lantana : tailler les fleurs du Sud au bon moment",
+   "categorie": "Taille et élagage",
+   "mots_cles": "taille bougainvillier, taille laurier-rose Béziers",
+   "image": "bougainvillier.jpg",
+   "date": "2027-06-28"
+  },
+  {
+   "slug": "arrosage-vacances-jardin",
+   "titre": "Partir en vacances l’été près de Béziers : qui s’occupe du jardin ?",
+   "categorie": "Résidences secondaires",
+   "mots_cles": "arrosage vacances jardin, entretien jardin été Béziers",
+   "image": "massif-piscine.jpg",
+   "date": "2027-07-05"
   },
   {
    "slug": "jardin-bord-de-mer-sel-vent",
    "titre": "Jardin en bord de mer : le sel, le sable et le vent",
    "categorie": "Entretien",
    "mots_cles": "jardin bord de mer Hérault",
-   "image": "palmier.jpg"
+   "image": "palmier.jpg",
+   "date": "2027-07-12"
+  },
+  {
+   "slug": "jardinier-gruissan-narbonne-plage",
+   "titre": "Jardinier à Gruissan et Narbonne-Plage : jardins entre mer et étangs",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Gruissan, jardinier Narbonne-Plage",
+   "image": "palmier.jpg",
+   "date": "2027-07-19"
+  },
+  {
+   "slug": "paillage-jardin-mediterraneen",
+   "titre": "Le paillage : le secret d’un jardin qui tient l’été à Béziers",
+   "categorie": "Aménagement",
+   "mots_cles": "paillage jardin, paillage méditerranéen Béziers",
+   "image": "massif-euphorbe.jpg",
+   "date": "2027-07-26"
+  },
+  {
+   "slug": "jardinier-lieuran-coulobres",
+   "titre": "Jardinier à Lieuran-lès-Béziers et Coulobres : entretien et taille",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Lieuran-lès-Béziers, jardinier Coulobres",
+   "image": "haie-laurier.jpg",
+   "date": "2027-08-02"
+  },
+  {
+   "slug": "cypres-qui-brunissent",
+   "titre": "Cyprès qui brunissent dans une haie à Béziers : pourquoi et que faire",
+   "categorie": "Entretien",
+   "mots_cles": "cyprès marron, haie de cyprès malade Béziers",
+   "image": "haie-rue.jpg",
+   "date": "2027-08-09"
+  },
+  {
+   "slug": "jardinier-beziers-centre-ville",
+   "titre": "Jardinier à Béziers centre-ville : cours, patios et petits jardins",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Béziers centre, petit jardin Béziers",
+   "image": "terrasse-bois.jpg",
+   "date": "2027-08-16"
   },
   {
    "slug": "faux-poivrier-taille",
    "titre": "Faux poivrier (schinus) : le tailler sans l’abîmer",
    "categorie": "Taille et élagage",
    "mots_cles": "taille faux poivrier, schinus molle",
-   "image": "poivrier-apres.jpg"
+   "image": "poivrier-apres.jpg",
+   "date": "2027-08-23"
+  },
+  {
+   "slug": "jardinier-cuxac-salleles",
+   "titre": "Jardinier à Cuxac-d’Aude et Sallèles-d’Aude : entretien de jardin",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Cuxac-d’Aude, jardinier Sallèles-d’Aude",
+   "image": "olivier.jpg",
+   "date": "2027-08-30"
   },
   {
    "slug": "automne-jardin-beziers",
    "titre": "Le jardin à l’automne à Béziers : ce qu’il faut faire en octobre et novembre",
    "categorie": "Entretien",
    "mots_cles": "jardin automne Béziers",
-   "image": "laurent-souffleur.jpg"
+   "image": "laurent-souffleur.jpg",
+   "date": "2027-09-06"
+  },
+  {
+   "slug": "contrat-entretien-jardin-beziers",
+   "titre": "Contrat d’entretien de jardin à Béziers : comment ça marche et combien ça coûte",
+   "categorie": "Prix",
+   "mots_cles": "contrat entretien jardin Béziers",
+   "image": "laurent-haie.jpg",
+   "date": "2027-09-13"
+  },
+  {
+   "slug": "jardinier-saint-genies-autignac",
+   "titre": "Jardinier à Saint-Geniès-de-Fontedit et Autignac : jardins de villages",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Saint-Geniès-de-Fontedit, jardinier Autignac",
+   "image": "arbre-cepee.jpg",
+   "date": "2027-09-20"
+  },
+  {
+   "slug": "planter-haie-beziers",
+   "titre": "Planter une haie à Béziers : quelles plantes choisir et quand",
+   "categorie": "Aménagement",
+   "mots_cles": "planter haie Béziers, haie méditerranéenne",
+   "image": "haie-large.jpg",
+   "date": "2027-09-27"
+  },
+  {
+   "slug": "jardinier-roujan-gabian",
+   "titre": "Jardinier à Roujan et Gabian : entretien et taille des oliviers",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Roujan, jardinier Gabian",
+   "image": "olivier2-apres.jpg",
+   "date": "2027-10-04"
+  },
+  {
+   "slug": "residence-secondaire-fermer-jardin-hiver",
+   "titre": "Résidence secondaire : préparer le jardin pour l’hiver avant de partir",
+   "categorie": "Résidences secondaires",
+   "mots_cles": "fermer résidence secondaire jardin hiver",
+   "image": "laurent-souffleur.jpg",
+   "date": "2027-10-11"
+  },
+  {
+   "slug": "dechets-verts-beziers",
+   "titre": "Déchets verts à Béziers : brûlage interdit, déchetteries et solutions",
+   "categorie": "Réglementation",
+   "mots_cles": "déchets verts Béziers, brûlage interdit Hérault",
+   "image": "laurent-souffleur.jpg",
+   "date": "2027-10-18"
+  },
+  {
+   "slug": "jardinier-portiragnes",
+   "titre": "Jardinier à Portiragnes : jardins de village et de bord de mer",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Portiragnes, Portiragnes-Plage",
+   "image": "terrasse.jpg",
+   "date": "2027-10-25"
+  },
+  {
+   "slug": "processionnaire-pin-herault",
+   "titre": "Chenilles processionnaires du pin autour de Béziers : les bons réflexes",
+   "categorie": "Entretien",
+   "mots_cles": "chenille processionnaire Béziers, nids pins Hérault",
+   "image": "arbre-cepee.jpg",
+   "date": "2027-11-01"
+  },
+  {
+   "slug": "jardinier-vinassan-armissan",
+   "titre": "Jardinier à Vinassan et Armissan : jardins au pied de la Clape",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Vinassan, jardinier Armissan",
+   "image": "jardin-sec-allee.jpg",
+   "date": "2027-11-08"
+  },
+  {
+   "slug": "buis-pyrale-beziers",
+   "titre": "Buis mangés par la pyrale à Béziers : que faire et par quoi les remplacer",
+   "categorie": "Entretien",
+   "mots_cles": "pyrale du buis Béziers, remplacer buis",
+   "image": "massif-traverses.jpg",
+   "date": "2027-11-15"
+  },
+  {
+   "slug": "jardinier-quarante-cruzy",
+   "titre": "Jardinier à Quarante et Cruzy : entretien de jardins dans l’ouest biterrois",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Quarante, jardinier Cruzy",
+   "image": "haie-large.jpg",
+   "date": "2027-11-22"
+  },
+  {
+   "slug": "jardinier-pomerols-pinet",
+   "titre": "Jardinier à Pomérols et Pinet : jardins entre vignes et étang de Thau",
+   "categorie": "Communes",
+   "mots_cles": "jardinier Pomérols, jardinier Pinet",
+   "image": "jardin-sec-banquette.jpg",
+   "date": "2027-11-29"
+  },
+  {
+   "slug": "figuier-taille-beziers",
+   "titre": "Tailler un figuier à Béziers : quand et comment",
+   "categorie": "Taille et élagage",
+   "mots_cles": "taille figuier Béziers, quand tailler figuier",
+   "image": "arbre-cepee.jpg",
+   "date": "2027-12-06"
+  },
+  {
+   "slug": "agrumes-hiver-beziers",
+   "titre": "Citronniers et agrumes à Béziers : les protéger en hiver",
+   "categorie": "Entretien",
+   "mots_cles": "citronnier hiver Béziers, protéger agrumes froid",
+   "image": "terrasse.jpg",
+   "date": "2027-12-13"
+  },
+  {
+   "slug": "calendrier-jardin-beziers",
+   "titre": "Le calendrier du jardin à Béziers, mois par mois",
+   "categorie": "Entretien",
+   "mots_cles": "calendrier jardin Béziers, travaux jardin par mois Hérault",
+   "image": "hero-large.jpg",
+   "date": "2027-12-20"
+  },
+  {
+   "slug": "idees-jardin-mediterraneen-beziers",
+   "titre": "5 idées de jardin méditerranéen pour une maison à Béziers",
+   "categorie": "Aménagement",
+   "mots_cles": "jardin méditerranéen Béziers, idées aménagement",
+   "image": "jardin-sec-banquette.jpg",
+   "date": "2027-12-27"
   }
  ]
 }
