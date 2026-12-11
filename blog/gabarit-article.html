@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1F5C3B">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITRE_PAGE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{CANONIQUE}}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{TITRE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="{{IMAGE_ABS}}">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="./" aria-label="Laurent Garrigues, paysagiste, accueil"><img src="img/logo-olivier.png" width="50" height="50" alt="" style="width:50px;height:50px;border-radius:50%;display:block;box-shadow:0 0 0 2px #1F5C3B"><span><b>Laurent Garrigues</b><small>Jardinier paysagiste · Béziers</small></span></a>
+ <nav class="main" id="nav" aria-label="Menu"><a href="./#prestations">Prestations</a><a href="./#laurent">Qui suis-je</a><a href="./#realisations">Réalisations</a><a href="./#methode">Le suivi</a><a href="blog.html" aria-current="page">Blog</a><a href="./#devis">Contact</a></nav>
+ <a class="btn pri" href="./#devis">Demander un devis</a>
+ <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+
+<main>
+<div class="wrap">
+ <div class="crumbs"><a href="./">Accueil</a> › <a href="blog.html">Blog</a> › {{CATEGORIE}}</div>
+ <div class="ahead">
+  <span class="tag">{{CATEGORIE}}</span>
+  <h1>{{TITRE}}</h1>
+  <p class="lead">{{CHAPO}}</p>
+  <div class="byline"><img src="img/laurent-portrait.jpg" alt=""><span><b>Laurent Garrigues</b>Jardinier paysagiste à Béziers · {{DATE}} · {{MINUTES}} min de lecture</span></div>
+ </div>
+ <figure style="margin:0"><div class="acover"><img src="img/{{IMAGE}}" alt="{{LEGENDE}}"></div><figcaption class="acover-cap">{{LEGENDE}}</figcaption></figure>
+ <article class="prose">
+{{CORPS}}
+ </article>
+ <div class="author"><img src="img/laurent-portrait.jpg" alt="Laurent Garrigues"><div><b>Laurent Garrigues</b><p>Jardinier paysagiste à Béziers depuis 2011. Je taille, j'entretiens et j'aménage les jardins du Biterrois, de Narbonne à Mèze. Je suis aussi responsable de la coopérative de jardiniers Vert Occitan. Visite et devis gratuits, réponse sous 24 h.</p></div></div>
+ <section class="also"><h2>À lire aussi</h2><div class="posts">{{AUSSI}}</div></section>
+</div>
+</main>
+<footer><div class="wrap row">
+ <div><b>Laurent Garrigues</b><br>Jardinier paysagiste à Béziers · taille, entretien et aménagement de jardins</div>
+ <div>06 84 21 17 04 · jardinaturel@orange.fr<br><a href="./">Accueil</a> · <a href="blog.html">Blog</a> · <a href="./#devis">Devis gratuit</a></div>
+</div></footer>
+<div class="callbar"><a class="btn out" href="tel:+33684211704"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a><a class="btn pri" href="./#devis">Devis gratuit</a></div>
+<script>
+(function(){const n=document.getElementById('nav'),b=document.getElementById('menuBtn');b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fermer':'Menu';});})();
+</script>
+</body>
+</html>

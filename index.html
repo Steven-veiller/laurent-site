@@ -713,11 +713,12 @@ footer a{color:#fff}
 
 <section class="ch" id="blog">
  <div class="wrap">
-  <div class="head rv"><div><div class="kicker"><b>06</b>Le blog</div><h2>Conseils du <em class="s">jardinier</em></h2></div><p>Bien choisir son paysagiste, les prix, la taille au bon moment : un nouvel article tous les quinze jours, écrit à partir de mes chantiers dans le Biterrois.</p></div>
-  <div class="bposts rv">
-   <a class="bp" href="article-prix-paysagiste-beziers.html"><div class="im"><img class="ph" src="img/haie-large.jpg" alt="" loading="lazy"></div><div class="bd"><span class="tag">Prix</span><h3>Combien coûte un paysagiste à Béziers en 2026 ?</h3><span class="meta">7 octobre 2026 · 5 min</span></div></a>
-   <a class="bp" href="article-trouver-paysagiste-beziers.html"><div class="im"><img class="ph" src="img/laurent-haie.jpg" alt="" loading="lazy" style="object-position:50% 30%"></div><div class="bd"><span class="tag">Bien choisir</span><h3>Comment trouver un bon jardinier ou paysagiste à Béziers</h3><span class="meta">23 septembre 2026 · 6 min</span></div></a>
-   <a class="bp" href="article-residence-secondaire-jardin.html"><div class="im"><img class="ph" src="img/laurent-souffleur.jpg" alt="" loading="lazy"></div><div class="bd"><span class="tag">Résidences secondaires</span><h3>Résidence secondaire à Valras, Sérignan ou Vendres : faire entretenir son jardin à distance</h3><span class="meta">9 septembre 2026 · 4 min</span></div></a>
+  <div class="head rv"><div><div class="kicker"><b>06</b>Le blog</div><h2>Conseils du <em class="s">jardinier</em></h2></div><p>Bien choisir son paysagiste, les prix, la taille au bon moment : deux nouveaux articles par semaine, écrits à partir de mes chantiers autour de Béziers.</p></div>
+  <div class="bposts rv"><!-- BLOG:DERNIERS -->
+   <a class="bp" href="article-taille-murier-tete-de-chat-beziers.html"><div class="im"><img class="ph" src="img/murier-apres.jpg" alt="" loading="lazy"></div><div class="bd"><span class="tag">Taille et élagage</span><h3>Quand tailler un mûrier en tête de chat à Béziers ? Le bon calendrier</h3><span class="meta">11 décembre 2026 · 5 min</span></div></a>
+   <a class="bp" href="article-prix-paysagiste-beziers.html"><div class="im"><img class="ph" src="img/haie-large.jpg" alt="" loading="lazy"></div><div class="bd"><span class="tag">Prix</span><h3>Combien coûte un paysagiste à Béziers en 2026 ?</h3><span class="meta">7 octobre 2026 · 5 min</span></div></a>
+   <a class="bp" href="article-trouver-paysagiste-beziers.html"><div class="im"><img class="ph" src="img/laurent-haie.jpg" alt="" loading="lazy"></div><div class="bd"><span class="tag">Bien choisir</span><h3>Comment trouver un bon jardinier ou paysagiste à Béziers (et éviter les mauvaises surprises)</h3><span class="meta">23 septembre 2026 · 6 min</span></div></a>
+   <!-- /BLOG:DERNIERS -->
   </div>
   <div style="margin-top:30px;display:flex;justify-content:center" class="rv"><a class="btn out" href="blog.html">Tous les articles <span class="arrow" aria-hidden="true">→</span></a></div>
  </div>
@@ -782,6 +783,8 @@ footer a{color:#fff}
     <label class="f" for="msg">Quelques mots sur votre jardin<textarea class="inp" id="msg" name="msg" placeholder="Par exemple : un mûrier à tailler et une haie de lauriers d'environ 30 m, 2 m de haut, avant Noël."></textarea></label>
     <p class="hint" style="margin:0;font-size:15px;color:var(--muted)">Vous avez des photos du jardin ? Envoyez-les par SMS au <a href="tel:+33684211704">06 84 21 17 04</a> ou en réponse au mail de Laurent : ça l’aide à vous répondre plus vite.</p>
     <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <div aria-hidden="true" style="position:absolute;left:-5000px;top:auto;width:1px;height:1px;overflow:hidden"><label>Votre site web (laissez vide)<input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
+    <div id="ts"></div>
     <label class="consent"><input type="checkbox" id="c1" required><span>J'accepte que Laurent Garrigues utilise ces informations pour répondre à ma demande. <a href="#confidentialite">Confidentialité</a></span></label>
     <label class="consent"><input type="checkbox" id="c2"><span>Je veux bien recevoir, de temps en temps, un conseil de saison pour mon jardin. Désinscription en un clic.</span></label>
     <p class="err" id="err" hidden></p>
@@ -869,20 +872,27 @@ T.forEach(t=>{const dx=(t[1]-3.215)*80.8,dy=-(t[2]-43.344)*111.2;const d=documen
 
 // form
 const FORM_URL='https://laurent-formulaire.jardinaturel.workers.dev';
+// Anti-spam : clé du site Cloudflare Turnstile (laisser vide tant qu'elle n'est pas créée)
+const TS_KEY='';
+const T0=Date.now();
+if(TS_KEY){window.tsReady=()=>turnstile.render('#ts',{sitekey:TS_KEY,language:'fr',appearance:'interaction-only'});const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?onload=tsReady&render=explicit';sc.async=true;document.head.appendChild(sc);}
 const err=document.getElementById('err');
 form.addEventListener('submit',async e=>{e.preventDefault();
  const miss=[];if(!form.nom.value.trim())miss.push('votre nom et prénom');if(!form.tel.value.trim())miss.push('votre téléphone');if(!form.commune.value.trim())miss.push('votre commune');
  if(miss.length){err.textContent='Il manque '+miss.join(', ')+'.';err.hidden=false;return;}
+ const telN=form.tel.value.replace(/[^\d+]/g,'').replace(/^\+33/,'0').replace(/^0033/,'0');
+ if(!/^0[1-9]\d{8}$/.test(telN)){err.textContent='Indiquez un numéro de téléphone à 10 chiffres, par exemple 06 12 34 56 78.';err.hidden=false;return;}
  if(!document.getElementById('c1').checked){err.textContent='Cochez la case d’accord pour que Laurent puisse vous répondre.';err.hidden=false;return;}
  err.hidden=true;const bt=form.querySelector('button[type=submit]');bt.disabled=true;bt.style.opacity='.6';
  const t=form.querySelector('input[name=type]:checked');
  const data={nom:form.nom.value.trim(),tel:form.tel.value.trim(),mail:form.mail.value.trim(),commune:form.commune.value.trim(),
   type:t?t.value:'',travaux:[...form.querySelectorAll('input[name=travaux]:checked')].map(x=>x.value),
-  msg:form.msg.value.trim(),saison:document.getElementById('c2').checked,botcheck:form.botcheck.checked};
+  msg:form.msg.value.trim(),saison:document.getElementById('c2').checked,botcheck:form.botcheck.checked,
+  site:form.site.value,t:Date.now()-T0,ts:(TS_KEY&&window.turnstile)?turnstile.getResponse():''};
  try{const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const j=await r.json();
   if(!j.success)throw new Error(j.message);
   document.getElementById('formBody').hidden=true;document.getElementById('ok').hidden=false;}
- catch(x){err.innerHTML='L’envoi n’a pas marché. Appelez Laurent au <a href="tel:'+'+33684211704">06 84 21 17 04</a>, ou réessayez dans un instant.';err.hidden=false;bt.disabled=false;bt.style.opacity='';}});
+ catch(x){err.innerHTML='L’envoi n’a pas marché. Appelez Laurent au <a href="tel:'+'+33684211704">06 84 21 17 04</a>, ou réessayez dans un instant.';err.hidden=false;bt.disabled=false;bt.style.opacity='';if(TS_KEY&&window.turnstile)turnstile.reset();}});
 })();
 </script>
 
