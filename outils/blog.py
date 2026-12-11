@@ -23,7 +23,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://www.laurent-garrigues.fr'
 MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
 TEL_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>'
-OBLIG = ['titre', 'slug', 'date', 'categorie', 'description', 'chapo', 'image', 'legende', 'minutes']
+OBLIG = ['titre', 'slug', 'date', 'categorie', 'description', 'chapo', 'image', 'legende']
 
 
 def date_fr(d):
@@ -64,6 +64,7 @@ def cta(titre, texte):
 
 def markdown(texte, meta):
     out, para, liste, bloc = [], [], None, None
+    ordre = False
 
     def fin_para():
         if para:
@@ -73,8 +74,9 @@ def markdown(texte, meta):
     def fin_liste():
         nonlocal liste
         if liste is not None:
-            cls = ' class="checks"' if bloc == 'liste' else ''
-            out.append(f'<ul{cls}>' + ''.join(f'<li>{inline(x)}</li>' for x in liste) + '</ul>')
+            cls = ' class="checks"' if bloc == 'liste' and not ordre else ''
+            tag = 'ol' if ordre else 'ul'
+            out.append(f'<{tag}{cls}>' + ''.join(f'<li>{inline(x)}</li>' for x in liste) + f'</{tag}>')
             liste = None
 
     for ligne in texte.splitlines():
@@ -100,12 +102,15 @@ def markdown(texte, meta):
         if m:
             fin_para(); fin_liste()
             n = len(m.group(1)); out.append(f'<h{n}>{inline(m.group(2))}</h{n}>'); continue
-        m = re.match(r'^\s*[-*]\s+(.*)', l)
+        m = re.match(r'^\s*(?:([-*])|\d+[.)])\s+(.*)', l)
         if m:
             fin_para()
+            num = m.group(1) is None
+            if liste is not None and num != ordre:
+                fin_liste()
             if liste is None:
-                liste = []
-            liste.append(m.group(1)); continue
+                liste, ordre = [], num
+            liste.append(m.group(2)); continue
         fin_liste(); para.append(l.strip())
     fin_para(); fin_liste()
     if bloc:
@@ -129,6 +134,8 @@ def lire_article(p):
         sys.exit(f'{p.name} : image introuvable img/{meta["image"]}')
     dt.date.fromisoformat(meta['date'])
     meta['corps'] = m.group(2)
+    mots = len(re.sub(r'[#*:\[\]()\-]', ' ', meta['corps']).split())
+    meta['minutes'] = max(2, round(mots / 200))  # temps de lecture calculé
     meta['fichier'] = f'article-{meta["slug"]}.html'
     return meta
 

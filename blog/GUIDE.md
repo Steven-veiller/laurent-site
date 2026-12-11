@@ -1,6 +1,6 @@
 # Guide d'écriture du blog de Laurent Garrigues
 
-Ce guide sert à écrire chaque nouvel article, à la main ou par la tâche programmée.
+Ce guide sert à écrire les articles à l'avance, avant leur date de publication.
 
 ## Le rythme
 
@@ -59,7 +59,7 @@ Le but du blog est que Laurent sorte sur Google (et dans les réponses des IA) q
 
 ## La forme
 
-- 700 à 1 100 mots. `minutes` = nombre de mots ÷ 200, arrondi.
+- 600 à 1 100 mots. Le temps de lecture est calculé tout seul.
 - Titre de 50 à 70 caractères, avec la commune ou « Béziers » quand c'est possible.
 - `description` : 140 à 160 caractères, donne envie de cliquer.
 - `chapo` : 1 à 2 phrases qui disent tout de suite au lecteur ce qu'il va trouver.
@@ -83,7 +83,6 @@ description: ...
 chapo: ...
 image: murier-apres.jpg
 legende: ...
-minutes: 5
 cta_titre: Un mûrier à tailler cet hiver ?
 cta_texte: Je passe voir l'arbre et je vous envoie un devis sous 24 h.
 ---
