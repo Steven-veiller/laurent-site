@@ -6,6 +6,8 @@ Ce guide sert à écrire chaque nouvel article, à la main ou par la tâche prog
 
 - Jusqu'au 13 juin 2027 : 2 articles par semaine, le lundi et le jeudi.
 - À partir du 14 juin 2027 : 1 article par semaine, le lundi.
+- Les articles sont écrits à l'avance, chacun avec sa date de publication dans son nom de fichier et son en-tête. Chaque matin, l'automatisation GitHub `.github/workflows/blog.yml` lance `outils/blog.py` : les articles dont la date est arrivée apparaissent sur le site, les autres restent cachés.
+- Un lien vers un article pas encore publié s'affiche en texte simple, puis devient un vrai lien le jour où l'article sort.
 - Les sujets sont dans `blog/calendrier.json`, dans l'ordre. On prend le premier sujet qui n'a pas encore de fichier dans `blog/articles/`.
 - Quand il reste moins de 6 sujets, on en ajoute 10 à la fin du calendrier, en suivant les priorités ci-dessous.
 

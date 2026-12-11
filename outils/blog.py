@@ -36,11 +36,23 @@ def esc(s):
     return re.sub(r' ([?!:;»])', '\u00a0\\1', s).replace('« ', '«\u00a0')
 
 
+EN_LIGNE = set()  # fichiers article-*.html déjà publiés
+
+
+def lien(m):
+    texte, url = m.group(1), m.group(2)
+    # Lien vers un article pas encore publié : on garde le texte, sans lien (il apparaîtra le jour venu).
+    if re.match(r'^article-[\w-]+\.html', url) and url.split('#')[0] not in EN_LIGNE:
+        return texte
+    ext = ' target="_blank" rel="noopener"' if url.startswith('http') else ''
+    return f'<a href="{url}"{ext}>{texte}</a>'
+
+
 def inline(s):
     s = esc(s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', s)
-    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: f'<a href="{m.group(2)}"' + (' target="_blank" rel="noopener"' if m.group(2).startswith('http') else '') + f'>{m.group(1)}</a>', s)
+    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lien, s)
     return s
 
 
@@ -176,6 +188,10 @@ def main():
     publies = [a for a in articles if a['date'] <= auj]
     anciens = json.loads((RACINE / 'blog' / 'existants.json').read_text(encoding='utf-8'))
     tous = sorted(publies + anciens, key=lambda a: a['date'], reverse=True)
+    EN_LIGNE.update(a['fichier'] for a in tous)
+    for a in articles:  # retire une page publiée par erreur avant sa date
+        if a['date'] > auj and (RACINE / a['fichier']).exists():
+            (RACINE / a['fichier']).unlink()
 
     for a in publies:
         meme = [x for x in tous if x is not a and x['categorie'] == a['categorie']]
@@ -184,9 +200,13 @@ def main():
 
     cal = json.loads((RACINE / 'blog' / 'calendrier.json').read_text(encoding='utf-8'))
     faits = {a['slug'] for a in articles}
-    prochain = next((s for s in cal['sujets'] if s['slug'] not in faits), None)
+    a_venir = sorted((a for a in articles if a['date'] > auj), key=lambda a: a['date'])
+    if a_venir:
+        prochain, jour = a_venir[0], a_venir[0]['date']
+    else:
+        prochain = next((s for s in cal['sujets'] if s['slug'] not in faits), None)
+        jour = next_date(auj, cal) if prochain else None
     if prochain:
-        jour = next_date(auj, cal)
         bloc = (f'<div class="soon"><div><b>Prochain article le {date_fr(jour)}</b><br><span>{esc(prochain["titre"])}</span></div>'
                 f'<a class="btn pri" href="./#devis">Demander un devis gratuit</a></div>')
     else:
@@ -206,7 +226,7 @@ def main():
     sm += ''.join(f'  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls)
     sm += '</urlset>\n'
     (RACINE / 'sitemap.xml').write_text(sm, encoding='utf-8')
-    print(f'{len(tous)} articles en ligne, {len(articles) - len(publies)} programmés plus tard.'
+    print(f'{len(tous)} articles en ligne, {len(a_venir)} programmés (dernier : {a_venir[-1]["date"] if a_venir else "aucun"}).'
           + (f' Prochain sujet : {prochain["titre"]}' if prochain else ' Calendrier terminé.'))
 
 

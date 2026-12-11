@@ -1,0 +1,48 @@
+# Publie automatiquement les articles du blog à leur date.
+# Chaque matin, construit le blog (outils/blog.py) : les articles dont la date
+# est arrivée apparaissent sur le site. Rien ne change les autres jours.
+name: Publication du blog
+
+on:
+  schedule:
+    - cron: '7 5 * * *'   # tous les jours vers 6 h (heure de Paris en hiver)
+  workflow_dispatch: {}     # bouton « Run workflow » pour lancer à la main
+  push:
+    branches: [main]
+    paths: ['blog/**', 'outils/blog.py']
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: blog
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Construire le blog
+        env:
+          TZ: Europe/Paris
+        run: python3 outils/blog.py
+      - name: Publier les changements
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Aucun nouvel article aujourd'hui."
+            exit 0
+          fi
+          git config user.name "Publication du blog"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Blog : publication automatique du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git push
+          # Les envois faits par cette automatisation ne relancent pas toujours le site : on le demande.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "Le site se mettra à jour au prochain envoi."
