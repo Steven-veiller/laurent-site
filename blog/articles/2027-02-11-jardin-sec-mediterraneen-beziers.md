@@ -54,6 +54,6 @@ Oui, si on mélange les floraisons : iris et cistes au printemps, sauges et lava
 
 ### Peut-on transformer seulement une partie du jardin ?
 
-Bien sûr. Beaucoup de clients commencent par remplacer le coin de pelouse qui grille chaque été. Comme jardinier et paysagiste à Béziers, je vous aide à avancer par étapes.
+Bien sûr. Beaucoup de clients commencent par remplacer le coin de pelouse qui grille chaque été. Comme paysagiste et jardinier à Béziers, je vous aide à avancer par étapes.
 
 ::: devis

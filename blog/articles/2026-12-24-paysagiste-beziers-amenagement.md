@@ -62,6 +62,6 @@ Non. On peut garder ce qui va bien (un bel arbre, une haie en bonne santé) et t
 
 ### Vous travaillez seulement à Béziers ?
 
-Je suis jardinier et paysagiste à Béziers, et je me déplace de Narbonne à Mèze.
+Je suis paysagiste et jardinier à Béziers, et je me déplace de Narbonne à Mèze.
 
 ::: devis

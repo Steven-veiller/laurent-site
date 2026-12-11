@@ -52,7 +52,7 @@ Les hortensias, les rhododendrons et la plupart des gazons classiques souffrent 
 
 ### Ces plantes poussent aussi en bord de mer ?
 
-La plupart, oui : lavande, romarin, pittosporum, laurier-rose, euphorbe supportent bien les embruns. Comme jardinier et paysagiste à Béziers, je les plante aussi à Valras ou à Sérignan.
+La plupart, oui : lavande, romarin, pittosporum, laurier-rose, euphorbe supportent bien les embruns. Comme paysagiste et jardinier à Béziers, je les plante aussi à Valras ou à Sérignan.
 
 ### Peut-on planter en avril ?
 

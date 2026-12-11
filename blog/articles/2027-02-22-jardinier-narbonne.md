@@ -36,7 +36,7 @@ Pour ne pas vous faire payer des trajets inutiles, je regroupe mes passages dans
 
 ## Jardinier ou paysagiste : les deux
 
-Que vous cherchiez quelqu’un pour tondre et tailler, ou pour refaire un coin de jardin qui souffre du vent, c’est le même artisan qui vient. Je suis à la fois jardinier et paysagiste à Béziers, et à Narbonne j’apporte la même méthode : visite gratuite, devis détaillé, compte rendu photo après chaque passage. Je vous explique la différence entre les deux métiers dans [jardinier ou paysagiste à Béziers](article-jardinier-ou-paysagiste-beziers.html).
+Que vous cherchiez quelqu’un pour tondre et tailler, ou pour refaire un coin de jardin qui souffre du vent, c’est le même artisan qui vient. Je suis à la fois paysagiste et jardinier à Béziers, et à Narbonne j’apporte la même méthode : visite gratuite, devis détaillé, compte rendu photo après chaque passage. Je vous explique la différence entre les deux métiers dans [jardinier ou paysagiste à Béziers](article-jardinier-ou-paysagiste-beziers.html).
 
 ## Le crédit d’impôt
 
