@@ -15,7 +15,9 @@ Blocs spéciaux dans le texte :
   ::: liste        (liste à coches dans un encadré, une ligne « - » par point)
   ::: encadre Titre (encadré avec un titre, texte libre)
   ::: devis        (bandeau « Demander un devis »)
-  :::              (fin d'un bloc liste ou encadre)
+  ::: photos       (grille de photos : une ligne ![légende](fichier.jpg) par photo)
+  :::              (fin d'un bloc liste, encadre ou photos)
+Photo seule dans le texte : ![légende](fichier.jpg), fichier dans img/
 """
 import datetime as dt, html, json, pathlib, re, sys
 
@@ -90,6 +92,8 @@ def markdown(texte, meta):
                 bloc = None
             elif arg == 'devis':
                 out.append(cta(meta.get('cta_titre', 'Parlons de votre jardin'), meta.get('cta_texte', 'Visite gratuite de Narbonne à Mèze. Devis par mail sous 24 h.')))
+            elif arg == 'photos':
+                bloc = 'photos'; out.append('<div class="photos">')
             elif arg == 'liste':
                 bloc = 'liste'; out.append('<div class="box">')
             elif arg.startswith('encadre'):
@@ -98,6 +102,16 @@ def markdown(texte, meta):
             continue
         if not l.strip():
             fin_para(); fin_liste(); continue
+        m = re.match(r'^!\[([^\]]*)\]\(([^)\s]+)\)$', l.strip())
+        if m:
+            fin_para(); fin_liste()
+            f = m.group(2).removeprefix('img/')
+            if not (RACINE / 'img' / f).exists():
+                sys.exit(f'image introuvable img/{f}')
+            leg = inline(m.group(1))
+            out.append(f'<figure><img src="img/{esc(f)}" alt="{esc(m.group(1))}" loading="lazy">'
+                       + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>')
+            continue
         m = re.match(r'^(#{2,3})\s+(.*)', l)
         if m:
             fin_para(); fin_liste()

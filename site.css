@@ -86,6 +86,10 @@ header .btn{min-height:46px;padding:0 20px;font-size:15px}
 .prose li{margin-bottom:8px}
 .prose figure{margin:30px 0}
 .prose figure img{border-radius:20px;width:100%}
+.prose .photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:30px 0}
+.prose .photos figure{margin:0}
+.prose .photos img{aspect-ratio:4/3;object-fit:cover;height:auto}
+@media (max-width:560px){.prose .photos{grid-template-columns:1fr}}
 .prose figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin:28px 0}
 .box b.t{display:block;font-family:var(--display);font-size:19px;margin-bottom:8px}

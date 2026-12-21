@@ -1,0 +1,51 @@
+---
+titre: Création d’un jardin méditerranéen à Sérignan : le chantier en photos
+slug: creation-jardin-mediterraneen-serignan
+date: 2026-12-21
+categorie: Réalisations
+description: Création complète d’un jardin à Sérignan par Laurent Garrigues, paysagiste à Béziers : paliers en traverses, pas japonais, massifs méditerranéens, cycas, yucca et strelitzias. Le chantier en photos.
+chapo: Un terrain en pente autour d’une maison avec piscine, à Sérignan. J’y ai créé un jardin méditerranéen sur plusieurs niveaux, facile à vivre et sobre en eau. Voici le résultat en photos.
+image: serignan-traverses.jpg
+legende: Les paliers en traverses de bois, avec le pas japonais qui monte vers la piscine.
+minutes: 3
+cta_titre: Un jardin à créer ou à refaire ?
+cta_texte: Je passe voir le terrain, on en parle ensemble, et je vous envoie un devis par mail sous 24 h.
+---
+
+Ce chantier, je viens de le terminer à Sérignan, à quelques minutes de Béziers. Autour de la maison et de la piscine, le terrain est en pente. L’idée : un jardin beau toute l’année, qui demande peu d’entretien et peu d’arrosage. Je suis paysagiste à Béziers depuis 2011, et c’est exactement le type de jardin que j’aime créer.
+
+## Rattraper la pente avec des paliers
+
+Pour rattraper la pente, j’ai créé des paliers bordés de traverses en bois. Entre les marches, un pas japonais en pierres plates permet de circuler sans abîmer les massifs, jusqu’au bord de la piscine.
+
+::: photos
+![Le pas japonais posé dans le gravier, entre deux traverses.](serignan-nandina.jpg)
+![Les paliers vus d’en bas, avec l’aloe et les strelitzias.](serignan-aloe.jpg)
+:::
+
+## Des massifs méditerranéens, sobres en eau
+
+Les massifs sont couverts de gravier concassé aux tons chauds, avec des bandes de pierres calcaires blanches et quelques gros rochers. Le gravier garde la fraîcheur du sol et limite les herbes indésirables. Côté plantes, j’ai choisi des espèces qui aiment notre soleil et supportent la sécheresse :
+
+- **cycas** et **yucca rostrata**, pour la structure ;
+- **strelitzias** (oiseaux de paradis), pour le côté exotique ;
+- **aloe**, **phormium** et **cordyline**, pour les feuillages graphiques ;
+- **nandina**, qui devient rouge orangé en hiver.
+
+![Le yucca rostrata, posé sur le gravier entre un rocher et les pierres blanches.](serignan-yucca.jpg)
+
+## L’allée le long de la maison
+
+Le long de la maison, une allée de gazon synthétique suit la courbe des massifs. Elle reste verte toute l’année, sans tonte et sans arrosage. Les massifs plantés à côté apportent la vie et les couleurs.
+
+![L’allée qui longe la maison, avec les massifs de cycas et de pierres blanches.](serignan-allee.jpg)
+
+![Le massif au bord de la piscine.](serignan-piscine.jpg)
+
+::: devis
+
+## Et après la création ?
+
+Un jardin comme celui-ci demande peu d’entretien, mais un peu quand même : nettoyer les feuilles sèches des strelitzias, tailler légèrement les arbustes, enlever les quelques herbes qui passent dans le gravier. Je peux m’en occuper au fil de l’année. Pour l’entretien courant, vous avez droit à 50 % de crédit d’impôt, grâce à la coopérative Vert Occitan, agréée Services à la personne.
+
+Vous habitez Sérignan, Béziers ou les environs et vous avez un jardin à créer ou à refaire ? Je passe voir le terrain et je vous propose un projet adapté à votre maison et à votre budget. Retrouvez aussi ce que je fais à Sérignan toute l’année dans [mon article sur Sérignan](article-jardinier-serignan.html).
