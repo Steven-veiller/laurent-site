@@ -16,6 +16,8 @@ Blocs spéciaux dans le texte :
   ::: encadre Titre (encadré avec un titre, texte libre)
   ::: devis        (bandeau « Demander un devis »)
   ::: photos       (grille de photos : une ligne ![légende](fichier.jpg) par photo)
+  ::: avant-apres  (paires de photos marquées Avant / Après, dans cet ordre)
+Vidéo : ![légende](fichier.mp4), muette et en boucle, avec fichier.jpg comme image d'attente
   :::              (fin d'un bloc liste, encadre ou photos)
 Photo seule dans le texte : ![légende](fichier.jpg), fichier dans img/
 """
@@ -94,6 +96,8 @@ def markdown(texte, meta):
                 out.append(cta(meta.get('cta_titre', 'Parlons de votre jardin'), meta.get('cta_texte', 'Visite gratuite de Narbonne à Mèze. Devis par mail sous 24 h.')))
             elif arg == 'photos':
                 bloc = 'photos'; out.append('<div class="photos">')
+            elif arg == 'avant-apres':
+                bloc = 'photos'; out.append('<div class="photos aa">')
             elif arg == 'liste':
                 bloc = 'liste'; out.append('<div class="box">')
             elif arg.startswith('encadre'):
@@ -109,8 +113,13 @@ def markdown(texte, meta):
             if not (RACINE / 'img' / f).exists():
                 sys.exit(f'image introuvable img/{f}')
             leg = inline(m.group(1))
-            out.append(f'<figure><img src="img/{esc(f)}" alt="{esc(m.group(1))}" loading="lazy">'
-                       + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>')
+            if f.endswith('.mp4'):
+                poster = f[:-4] + '.jpg'
+                media = (f'<video src="img/{esc(f)}" poster="img/{esc(poster)}" autoplay muted loop playsinline preload="metadata" '
+                         f'aria-label="{esc(m.group(1))}"></video>')
+            else:
+                media = f'<img src="img/{esc(f)}" alt="{esc(m.group(1))}" loading="lazy">'
+            out.append(f'<figure>{media}' + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>')
             continue
         m = re.match(r'^(#{2,3})\s+(.*)', l)
         if m:

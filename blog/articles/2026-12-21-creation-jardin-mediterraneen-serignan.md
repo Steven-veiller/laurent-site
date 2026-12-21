@@ -1,18 +1,31 @@
 ---
-titre: Création d’un jardin méditerranéen à Sérignan : le chantier en photos
+titre: Avant, après : la création d’un jardin méditerranéen à Sérignan
 slug: creation-jardin-mediterraneen-serignan
 date: 2026-12-21
 categorie: Réalisations
-description: Création complète d’un jardin à Sérignan par Laurent Garrigues, paysagiste à Béziers : paliers en traverses, pas japonais, massifs méditerranéens, cycas, yucca et strelitzias. Le chantier en photos.
-chapo: Un terrain en pente autour d’une maison avec piscine, à Sérignan. J’y ai créé un jardin méditerranéen sur plusieurs niveaux, facile à vivre et sobre en eau. Voici le résultat en photos.
+description: Avant, de la terre nue autour de la piscine ; après, un jardin méditerranéen sur plusieurs niveaux. Le chantier de création de Laurent Garrigues, paysagiste à Béziers, à Sérignan, en photos et en vidéo.
+chapo: Au départ, de la terre nue autour d’une piscine, à Sérignan. À l’arrivée, un jardin méditerranéen sur plusieurs niveaux, facile à vivre et sobre en eau. Voici le chantier, avant et après.
 image: serignan-traverses.jpg
-legende: Les paliers en traverses de bois, avec le pas japonais qui monte vers la piscine.
+legende: Après : les paliers en traverses de bois et le pas japonais, là où il n’y avait que de la terre.
 minutes: 3
 cta_titre: Un jardin à créer ou à refaire ?
 cta_texte: Je passe voir le terrain, on en parle ensemble, et je vous envoie un devis par mail sous 24 h.
 ---
 
-Ce chantier, je viens de le terminer à Sérignan, à quelques minutes de Béziers. Autour de la maison et de la piscine, le terrain est en pente. L’idée : un jardin beau toute l’année, qui demande peu d’entretien et peu d’arrosage. Je suis paysagiste à Béziers depuis 2011, et c’est exactement le type de jardin que j’aime créer.
+Ce chantier, je viens de le terminer à Sérignan, à quelques minutes de Béziers. Au départ, il n’y avait pas de jardin : une maison, une piscine, des murs, et de la terre tout autour. L’idée : en faire un jardin beau toute l’année, qui demande peu d’entretien et peu d’arrosage. Je suis paysagiste à Béziers depuis 2011, et j’aime ces chantiers où l’on part de zéro.
+
+## Avant : de la terre nue autour de la piscine
+
+![Le terrain avant les travaux : de la terre et du gravier autour de la piscine.](serignan-avant.mp4)
+
+## Avant, après : le même jardin
+
+::: avant-apres
+![De la terre en pente le long du mur.](serignan-avant-mur.jpg)
+![La pente rattrapée par des paliers en traverses et un pas japonais.](serignan-traverses.jpg)
+![La terre nue entre la piscine et le mur du fond.](serignan-avant-piscine.jpg)
+![Un massif planté le long de la piscine, sur gravier.](serignan-piscine.jpg)
+:::
 
 ## Rattraper la pente avec des paliers
 
@@ -40,12 +53,10 @@ Le long de la maison, une allée de gazon synthétique suit la courbe des massif
 
 ![L’allée qui longe la maison, avec les massifs de cycas et de pierres blanches.](serignan-allee.jpg)
 
-![Le massif au bord de la piscine.](serignan-piscine.jpg)
-
 ::: devis
 
 ## Et après la création ?
 
 Un jardin comme celui-ci demande peu d’entretien, mais un peu quand même : nettoyer les feuilles sèches des strelitzias, tailler légèrement les arbustes, enlever les quelques herbes qui passent dans le gravier. Je peux m’en occuper au fil de l’année. Pour l’entretien courant, vous avez droit à 50 % de crédit d’impôt, grâce à la coopérative Vert Occitan, agréée Services à la personne.
 
-Vous habitez Sérignan, Béziers ou les environs et vous avez un jardin à créer ou à refaire ? Je passe voir le terrain et je vous propose un projet adapté à votre maison et à votre budget. Retrouvez aussi ce que je fais à Sérignan toute l’année dans [mon article sur Sérignan](article-jardinier-serignan.html).
+Vous habitez Sérignan, Béziers ou les environs et vous avez un terrain nu ou un jardin à refaire ? Je passe voir le terrain et je vous propose un projet adapté à votre maison et à votre budget. Retrouvez aussi ce que je fais à Sérignan toute l’année dans [mon article sur Sérignan](article-jardinier-serignan.html).
