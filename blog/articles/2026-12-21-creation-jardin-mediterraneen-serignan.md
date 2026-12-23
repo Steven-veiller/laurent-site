@@ -3,7 +3,7 @@ titre: Avant, après : la création d’un jardin méditerranéen à Sérignan
 slug: creation-jardin-mediterraneen-serignan
 date: 2026-12-21
 categorie: Réalisations
-description: Avant, de la terre nue autour de la piscine ; après, un jardin méditerranéen sur plusieurs niveaux. Le chantier de création de Laurent Garrigues, paysagiste à Béziers, à Sérignan, en photos et en vidéo.
+description: Avant, de la terre nue autour de la piscine ; après, un jardin méditerranéen sur plusieurs niveaux. Le chantier de création de Laurent Garrigues, paysagiste à Béziers, à Sérignan : avant, pendant et après, en photos et en vidéo.
 chapo: Au départ, de la terre nue autour d’une piscine, à Sérignan. À l’arrivée, un jardin méditerranéen sur plusieurs niveaux, facile à vivre et sobre en eau. Voici le chantier, avant et après.
 image: serignan-traverses.jpg
 legende: Après : les paliers en traverses de bois et le pas japonais, là où il n’y avait que de la terre.
@@ -26,6 +26,12 @@ Ce chantier, je viens de le terminer à Sérignan, à quelques minutes de Bézie
 ![La terre nue entre la piscine et le mur du fond.](serignan-avant-piscine.jpg)
 ![Un massif planté le long de la piscine, sur gravier.](serignan-piscine.jpg)
 :::
+
+## Pendant les travaux
+
+Avant de poser quoi que ce soit, il faut préparer le terrain : niveler, poser les bordures qui dessinent les courbes des massifs, préparer le fond de l’allée. Ensuite viennent les premières plantes le long du mur, puis les traverses en bois qui vont tenir les paliers.
+
+![En cours de chantier : bordures posées, sol nivelé, premières plantes le long du mur et première traverse en place.](serignan-pendant.jpg)
 
 ## Rattraper la pente avec des paliers
 
