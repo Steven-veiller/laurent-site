@@ -5,8 +5,8 @@ date: 2027-07-19
 categorie: Communes
 description: Jardinier paysagiste basé à Béziers, je travaille à Gruissan et Narbonne-Plage : jardins de bord de mer, résidences secondaires, haies, palmiers. Devis gratuit sous 24 h.
 chapo: Au pied de la Clape, entre mer et étangs, Gruissan et Narbonne-Plage ont des jardins exposés au vent et au sel. Je viens de Béziers pour les entretenir.
-image: palmier.jpg
-legende: Un palmier, très présent sur le littoral narbonnais.
+image: serignan-nandina.jpg
+legende: Un jardin sec en paliers, avec pas japonais et nandina.
 cta_titre: Un jardin à Gruissan ou à Narbonne-Plage ?
 cta_texte: Je passe le voir, même en votre absence, et je vous envoie un devis sous 24 h.
 ---

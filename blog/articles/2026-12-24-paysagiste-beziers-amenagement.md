@@ -5,8 +5,8 @@ date: 2026-12-24
 categorie: Aménagement
 description: Créer ou refaire un jardin à Béziers avec un paysagiste : la visite, le plan, le choix des plantes adaptées au climat, la réalisation et l’entretien. Devis gratuit.
 chapo: Un jardin qui vous ressemble, beau toute l’année et qui ne demande pas trop d’eau : c’est possible à Béziers. Voici comment je travaille comme paysagiste, de la première visite aux premières fleurs.
-image: massif-traverses.jpg
-legende: Un massif bordé de traverses, planté de vivaces qui supportent la chaleur.
+image: serignan-allee.jpg
+legende: Un jardin créé à Sérignan : allée, cycas et pierres blanches le long de la maison.
 minutes: 5
 cta_titre: Un projet de jardin à Béziers ?
 cta_texte: Je viens voir le terrain, on en parle, et vous avez une proposition chiffrée sous 24 h.

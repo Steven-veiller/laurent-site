@@ -5,8 +5,8 @@ date: 2027-01-14
 categorie: Prix
 description: Tonte, haies, désherbage : l’entretien du jardin ouvre droit à 50 % de crédit d’impôt. Ce qui est concerné, le plafond, et comment en profiter à Béziers.
 chapo: Faire entretenir son jardin coûte moitié moins cher qu’on ne le pense, grâce au crédit d’impôt de 50 %. Voici ce qui est concerné, ce qui ne l’est pas, et comment en profiter près de Béziers.
-image: laurent-haie.jpg
-legende: La taille d’une haie, un des travaux concernés par le crédit d’impôt.
+image: olivier3-apres.jpg
+legende: Un olivier taillé : l’entretien courant du jardin ouvre droit au crédit d’impôt.
 minutes: 5
 cta_titre: Un entretien à moitié prix ?
 cta_texte: Je passe voir votre jardin et je vous dis ce qui ouvre droit au crédit d’impôt, devis sous 24 h.

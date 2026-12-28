@@ -5,8 +5,8 @@ date: 2027-06-03
 categorie: Résidences secondaires
 description: Gîte, villa ou maison louée l’été près de Béziers : pourquoi le jardin compte dans les avis, et comment organiser son entretien entre deux locations.
 chapo: Sur une annonce de location, le jardin et la piscine sont souvent les premières photos. Et dans les avis, un jardin négligé se remarque vite. Voici comment je m’en occupe entre deux séjours.
-image: piscine.jpg
-legende: Un jardin de location propre, prêt pour l’arrivée des vacanciers.
+image: serignan-piscine.jpg
+legende: Un massif sobre au bord d’une piscine, facile à garder propre.
 cta_titre: Une location à Béziers ou sur la côte ?
 cta_texte: Je cale l’entretien entre vos séjours et je vous envoie les photos. Devis sous 24 h.
 ---

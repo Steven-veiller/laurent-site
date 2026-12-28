@@ -225,7 +225,10 @@ def main():
 
     for a in publies:
         meme = [x for x in tous if x is not a and x['categorie'] == a['categorie']]
-        autres = (meme + [x for x in tous if x is not a and x not in meme])[:3]
+        autres, vues = [], {a.get('image')}
+        for x in meme + [x for x in tous if x is not a and x not in meme]:
+            if len(autres) < 3 and x.get('image') not in vues:  # jamais deux fois la même photo
+                autres.append(x); vues.add(x.get('image'))
         (RACINE / a['fichier']).write_text(page_article(a, autres, gabarit), encoding='utf-8')
 
     cal = json.loads((RACINE / 'blog' / 'calendrier.json').read_text(encoding='utf-8'))

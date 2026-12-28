@@ -5,8 +5,8 @@ date: 2027-01-07
 categorie: Communes
 description: Jardinier paysagiste près de Béziers, j’entretiens les jardins de Valras-Plage : plantes qui supportent le sel, haies, palmiers, résidences secondaires. Devis gratuit.
 chapo: À Valras-Plage, le jardin vit avec le sable, le sel et le vent. Je suis jardinier paysagiste à Béziers, à deux pas, et voici comment j’entretiens ces jardins de bord de mer toute l’année.
-image: palmier.jpg
-legende: Un palmier, typique des jardins du bord de mer.
+image: serignan-aloe.jpg
+legende: Un massif sec avec aloe et strelitzias, adapté au climat du littoral.
 minutes: 5
 cta_titre: Un jardin à Valras-Plage ?
 cta_texte: Je passe le voir, même en votre absence, et je vous envoie un devis sous 24 h.

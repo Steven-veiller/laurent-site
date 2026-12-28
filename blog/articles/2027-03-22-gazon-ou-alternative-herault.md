@@ -5,8 +5,8 @@ date: 2027-03-22
 categorie: Aménagement
 description: Pelouse jaune l’été, arrosage interdit, tonte sans fin : faut-il garder son gazon à Béziers ? Les alternatives qui restent vertes avec peu d’eau, par un paysagiste du coin.
 chapo: Chaque été, la même question : pourquoi ma pelouse grille ? À Béziers, un gazon classique demande beaucoup d’eau. Voici les solutions, de la pelouse mieux gérée aux vraies alternatives.
-image: jardin-zen.jpg
-legende: Un jardin sans pelouse, calme et facile à entretenir.
+image: serignan-traverses.jpg
+legende: À Sérignan, du gazon synthétique et des massifs sur gravier à la place d’une pelouse.
 cta_titre: Votre pelouse vous coûte trop d’eau ?
 cta_texte: Je viens voir le jardin et je vous propose des solutions, devis sous 24 h.
 ---

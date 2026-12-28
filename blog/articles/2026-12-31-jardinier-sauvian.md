@@ -5,8 +5,8 @@ date: 2026-12-31
 categorie: Communes
 description: Jardinier paysagiste à Béziers, j’entretiens les jardins de Sauvian : haies, tonte, taille des fruitiers et des oliviers, débroussaillage. Visite et devis gratuits.
 chapo: À Sauvian, entre Béziers et la mer, les jardins sont souvent grands et bien plantés. Je viens les entretenir toute l’année : haies, pelouse, fruitiers et oliviers.
-image: haie-laurier.jpg
-legende: Une haie de lauriers taillée droite, sur toute la longueur.
+image: laurent-portrait.jpg
+legende: Laurent Garrigues, jardinier paysagiste à Béziers depuis 2011.
 minutes: 4
 cta_titre: Un jardin à Sauvian ?
 cta_texte: Visite gratuite et devis par mail sous 24 h, sans engagement.

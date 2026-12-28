@@ -5,8 +5,8 @@ date: 2027-06-10
 categorie: Entretien
 description: Paillage, arrosage le matin, tonte haute, pas de grosse taille : les bons gestes pour aider son jardin à passer la canicule à Béziers, par un jardinier du coin.
 chapo: Quand le thermomètre dépasse 35 °C plusieurs jours de suite, le jardin souffre. Voici les gestes qui sauvent vraiment les plantes pendant une canicule à Béziers.
-image: cactus.jpg
-legende: Des plantes grasses, à l’aise même en pleine canicule.
+image: serignan-yucca.jpg
+legende: Un yucca rostrata sur gravier, à l’aise même en pleine canicule.
 cta_titre: Votre jardin souffre de la chaleur ?
 cta_texte: Je passe le voir et je vous dis quoi faire. Devis sous 24 h.
 ---

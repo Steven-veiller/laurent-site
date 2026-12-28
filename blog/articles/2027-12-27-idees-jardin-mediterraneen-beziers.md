@@ -5,8 +5,8 @@ date: 2027-12-27
 categorie: Aménagement
 description: Un coin d’ombre sous un olivier, un jardin sec, une allée de lavandes : 5 idées de jardin méditerranéen pour une maison à Béziers, par un paysagiste du coin.
 chapo: Envie de refaire votre jardin l’année prochaine ? Voici 5 idées simples de jardin méditerranéen, qui vont bien avec notre climat et nos maisons autour de Béziers.
-image: jardin-sec-banquette.jpg
-legende: Un jardin sec fleuri, avec une banquette en pierre.
+image: serignan-allee.jpg
+legende: Un jardin méditerranéen créé à Sérignan : cycas, strelitzias et pierres blanches.
 cta_titre: Un projet de jardin pour l’année prochaine ?
 cta_texte: Je viens voir votre jardin et je vous propose un projet chiffré sous 24 h.
 ---

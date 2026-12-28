@@ -5,8 +5,8 @@ date: 2027-04-05
 categorie: Communes
 description: Jardinier paysagiste à Béziers, j’entretiens les jardins de Vendres, Vendres-Plage et Lespignan : haies, tonte, oliviers, résidences secondaires. Devis gratuit sous 24 h.
 chapo: Entre l’étang de Vendres, les vignes et la mer, Vendres et Lespignan ont des jardins très variés. Je viens de Béziers pour les entretenir, toute l’année.
-image: terrasse-bois.jpg
-legende: Une terrasse en bois entourée de verdure.
+image: callistemon.jpg
+legende: Des callistemons en fleurs sur paillage minéral, à l’aise sous notre climat.
 cta_titre: Un jardin à Vendres ou à Lespignan ?
 cta_texte: Visite gratuite, même en votre absence, et devis par mail sous 24 h.
 ---

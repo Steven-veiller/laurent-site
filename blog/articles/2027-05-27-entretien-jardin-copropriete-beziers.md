@@ -5,8 +5,8 @@ date: 2027-05-27
 categorie: Professionnels
 description: Syndics et conseils syndicaux : comment organiser l’entretien des espaces verts d’une copropriété à Béziers, le calendrier, le contrat et les comptes rendus.
 chapo: Les espaces verts d’une copropriété, c’est l’image de la résidence. Voici comment j’organise leur entretien avec les syndics et les conseils syndicaux autour de Béziers.
-image: massif-piscine.jpg
-legende: Des massifs entretenus, autour d’une piscine commune.
+image: yucca.jpg
+legende: Un yucca en fleurs devant un bougainvillier, peu exigeant en entretien.
 cta_titre: Une copropriété à Béziers ?
 cta_texte: Je viens visiter les espaces verts et je vous envoie une proposition sous 24 h.
 ---

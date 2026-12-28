@@ -5,8 +5,8 @@ date: 2027-10-11
 categorie: Résidences secondaires
 description: Avant de fermer votre maison de vacances près de Béziers pour l’hiver : tailles, feuilles, arrosage, palmiers, plantes en pot. Ce qu’il faut faire, et qui s’en occupe ensuite.
 chapo: La saison est finie, vous fermez la maison de vacances. Voici comment laisser le jardin en bon état pour l’hiver, et le retrouver propre au printemps.
-image: laurent-souffleur.jpg
-legende: Un jardin nettoyé avant l’hiver, allées dégagées.
+image: murier-apres.jpg
+legende: Un mûrier taillé en tête de chat, prêt pour l’hiver.
 cta_titre: Une maison de vacances à fermer pour l’hiver ?
 cta_texte: Je m’occupe du jardin pendant votre absence, photos à l’appui. Devis sous 24 h.
 ---
